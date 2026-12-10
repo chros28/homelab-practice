@@ -3,7 +3,7 @@
 Small Proxmox-based lab for practicing vulnerability assessment, hardening and detection. 
 
 ## Hardware
-- RAM:16GB DDR4
+- RAM: 16GB DDR4
 - CPU: I7-9700k
 - GPU: RTX 2070 Super
 - SSD: 200GB SSD
