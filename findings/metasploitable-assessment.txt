@@ -19,3 +19,6 @@ Risk: High
 Impact: Several exploits such as DoS by overlapping range headers, privilege escalation and memory leaks.
 Recommendation: Upgrading to the latest releases such as 2.2.x or 2.4.x releases as the end of life was in july 2017.
 
+# lessons learned
+
+- check CVE ratings, do a bit more diligence with the research. This was a last minute practice.
