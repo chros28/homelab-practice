@@ -9,5 +9,6 @@ Small Proxmox-based lab for practicing vulnerability assessment, hardening and d
 ## Status
 - Completed: Isolated network, Kali, Metasploitable, scanning assessment.
 - Next: Either smaller VM's or implementing Wazuh. Firewall VM, windows target.
+- Future objectives: Implement more hands on experience with firewalls and networking. Strengthen my abilities to troubleshoot.
 ## Documentation
 - Architecture, troubleshooting log, vulnerability asessment.
