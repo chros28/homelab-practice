@@ -1,0 +1,10 @@
+## Temporarily setting the private IP and verifying
+
+To setup the ifconfig for a machine the syntax is
+sudo ifconfig [eth[0-9]] [temporary ip] netmask [ip range] 
+
+NOTE: first three numbers of attacking machine and target must match, but the last one can differ.
+for future me. DO NOT USE THE ROUTER IP!
+
+once you finish setting the ip. On the attacker machine if i remember correctly its like
+sudo ip addr [ip address] or something i forgot. 
