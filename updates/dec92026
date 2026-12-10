@@ -1,1 +1,43 @@
 
+proxmox server updates:
+ran a full upgrade 
+Wiped HDD, created a new directory
+Implemented backups
+
+Installing virtual machine (windows)
+Setting up VPN
+Making VM's VLAN-Aware
+
+
+Created an isolated lab configuration with Kali VM 
+
+
+Issues that i came across today:
+Trying to connect to the web client on my MacBook for my proxmox server setup
+Troubleshooted the connection by using netcat to see if the server is listening and running
+diagnostics on the proxmox server to see if the change router had affected. it.
+
+Isolated the problem by using a wired connection instead.
+
+Moved proxmox to enterprise to no subscription. Allocated HDD and SDD to dedicate VM's and backups.
+
+Used tcpdump to see if packets were reaching the server.
+
+established vmbr1 as an isolated lab network.
+
+installed metasploitable and bridged it through vmbr1, then after imported the disk .
+Setting a fixed address
+
+
+Lessons learned:
+I learned that there are certain commands you should use such tcpdump, nc and telnet to really diagnose
+the issues with a server. Wired connections usually solve the problem
+
+I learned that wget can be used basically anyway. I learned how to temporarily reset my password through the 
+grub. I will document the command most likely or, well now i know where to go for it. 
+
+future to do list:
+Virtual Machine
+Server Hardening
+Firewall Hardening
+redoing labs in the homelab. 
