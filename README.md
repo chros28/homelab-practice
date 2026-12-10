@@ -1,2 +1,11 @@
 # homelab-practice
-Docouments my homelabbing journey
+
+Small Proxmox-based lab for practicing vulnerability assessment, hardening and detection. 
+
+## Environment
+
+## Status
+
+## Documentation
+
+## To do list
