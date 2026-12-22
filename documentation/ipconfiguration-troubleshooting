@@ -8,3 +8,14 @@ for future me. DO NOT USE THE ROUTER IP!
 
 once you finish setting the ip. On the attacker machine if i remember correctly its like
 sudo ip addr [ip address] or something i forgot. 
+
+
+## If the virtual machine isn't connected but eth1 and eth0 are fine
+
+Check the status of the connections.
+If the connections arent up they are most likely not linked yet. 
+
+check nmcli manual
+check ip commands as well
+
+ex. ip link set eth[0-9] up 
