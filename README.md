@@ -39,7 +39,7 @@ Host OS: Proxmox VE 9 on dedicated hardware.
 | VM | Role | Lab address |
 |----|------|-------------|
 | Kali Linux | Attacker, with a Wazuh agent | 10.0.0.4 |
-| Metasploitable 2 | Intentionally vulnerable target | 10.0.0.x |
+| Metasploitable 2 | Intentionally vulnerable target | 10.0.0.5 |
 | Ubuntu Server 24.04 | Wazuh 5.0.0 (manager, indexer, dashboard), also monitored by its own agent | 10.0.0.6 |
 
 ## Status
