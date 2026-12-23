@@ -61,7 +61,7 @@ Host OS: Proxmox VE 9 on dedicated hardware.
 ## Documentation
 
 - [Vulnerability assessment of Metasploitable 2](findings/metasploitable-assessment.txt)
-- [Troubleshooting log](documentation/troubleshooting-log.md), including the Wazuh certificate problem and its fix
+- [Troubleshooting log](documentation/), including the Wazuh certificate problem and its fix
 - [IP configuration notes](documentation/ipconfiguration-troubleshooting.md)
 - [Progress updates](updates/)
 
